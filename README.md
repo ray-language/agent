@@ -7,11 +7,11 @@
 >
 > ```toml
 > [dependencies]
-> agent = "^0.2.1"
+> agent = "^0.2.2"
 > ```
 >
 > Without an index, the direct git dependency:
-> `agent = "git+https://github.com/ray-language/agent@v0.2.1"`.
+> `agent = "git+https://github.com/ray-language/agent@v0.2.2"`.
 
 
 Un modelo, tus herramientas y las de servidores MCP, en un bucle: el modelo pide una
